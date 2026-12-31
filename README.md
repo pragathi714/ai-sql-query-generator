@@ -22,3 +22,6 @@ SQL: SELECT * FROM students ORDER BY marks DESC LIMIT 5;
 Pragathi Allam
 
 Github: https://github.com/pragathi714
+
+## Skills
+Generative AI | Agentic AI | Python | Streamlit
